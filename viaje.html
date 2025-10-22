@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Primer viaje - Nuestros Recuerdos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" href="img/logo.png" />
+  </head>
+
+  <body style="background-color: #f6f7f7" class="text-gray-800 font-sans">
+    <!-- Navbar -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+      <div
+        class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-2">
+          <img src="img/logo.png" alt="Logo" class="w-8 h-8" />
+          <h1 class="font-semibold text-xl text-gray-900">
+            Nuestros Recuerdos
+          </h1>
+        </div>
+        <nav class="flex items-center gap-6">
+          <a
+            href="index.html"
+            class="text-gray-700 hover:text-emerald-500 transition"
+          >
+            Inicio
+          </a>
+          <a
+            href="viaje.html"
+            class="bg-emerald-400 text-white px-4 py-1 rounded-full text-sm hover:bg-emerald-500 transition"
+          >
+            Primer viaje
+          </a>
+          <a
+            href="galeria.html"
+            class="text-gray-700 hover:text-emerald-500 transition"
+          >
+            Galería
+          </a>
+          <a
+            href="formulario.html"
+            class="text-gray-700 hover:text-emerald-500 transition"
+            >Recuerdos</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- Sección principal -->
+    <main
+      class="flex flex-col md:flex-row items-center justify-center gap-10 px-6 py-20 md:py-28"
+    >
+      <div class="bg-white rounded-2xl shadow-md p-10 max-w-2xl">
+        <h2
+          class="text-3xl font-semibold text-gray-900 flex items-center gap-2 mb-6"
+        >
+          🌎 Ixtapa Zihuatanejo
+        </h2>
+        <p class="text-gray-700 text-lg leading-relaxed">
+          Desde el primer instante hasta la última risa compartida, cada paso de
+          ese viaje se grabó como la guía esencial de nuestra amistad.
+          Comprendimos entonces que, sin importar el lugar, nuestro verdadero
+          destino siempre sería estar juntas.
+        </p>
+      </div>
+
+      <!-- Collage de fotos -->
+      <div class="relative w-[400px] h-[400px]">
+        <img
+          src="img/foto1.jpg"
+          alt="Foto 1"
+          class="absolute top-0 left-12 w-40 h-40 rounded-full object-cover shadow-md"
+        />
+        <img
+          src="img/foto4.jpg"
+          alt="Foto 2"
+          class="absolute top-10 right-8 w-44 h-44 rounded-full object-cover shadow-md"
+        />
+        <img
+          src="img/foto2.jpg"
+          alt="Foto 3"
+          class="absolute bottom-10 left-10 w-48 h-48 rounded-full object-cover shadow-md"
+        />
+        <img
+          src="img/foto7.jpg"
+          alt="Foto 4"
+          class="absolute bottom-0 right-12 w-40 h-40 rounded-full object-cover shadow-md"
+        />
+      </div>
+    </main>
+  </body>
+</html>
